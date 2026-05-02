@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-surface: #031427;
+  --color-surface-dim: #031427;
+  --color-surface-bright: #2a3a4f;
+  --color-surface-container-lowest: #000f21;
+  --color-surface-container-low: #0b1c30;
+  --color-surface-container: #102034;
+  --color-surface-container-high: #1b2b3f;
+  --color-surface-container-highest: #26364a;
+  
+  --color-on-surface: #d3e4fe;
+  --color-on-surface-variant: #c6c6cd;
+  
+  --color-primary: #bec6e0;
+  --color-on-primary: #283044;
+  --color-primary-container: #0f172a;
+  --color-on-primary-container: #798098;
+  
+  --color-secondary: #2563EB; /* Adjusted from brand text for clarity */
+  --color-on-secondary: #ffffff;
+  
+  --color-tertiary: #10B981;
+  --color-on-tertiary: #003824;
+  
+  --color-error: #ffb4ab;
+  --color-outline: #64748B;
+  
+  --radius-sm: 0.125rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.375rem;
+  --radius-xl: 0.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans;
+  }
+}
+
+.myanmar-text {
+  line-height: 1.5; /* Increased for Myanmar script as per design system */
+}
